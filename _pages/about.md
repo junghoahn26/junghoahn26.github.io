@@ -11,7 +11,10 @@ I am a M.S. student at [Seoul National University](https://www.snu.ac.kr), worki
 
 ## Research Interests
 
-
+- Construction Robotics
+- Imitation Learning
+- Human-Robot Collaboration
 
 ## News
 
+- **[Apr. 2026]** Personal website launched.
