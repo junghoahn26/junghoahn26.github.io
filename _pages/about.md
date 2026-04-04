@@ -59,16 +59,41 @@ I am a M.S. student in Architectural Engineering at [Seoul National University](
 
 ## Experience
 
-- **Graduate Research Assistant**, SNUCEM, Seoul National University (Sep. 2025 – Present)
-- **Organizing Committee Assistant**, i3CE 2026, ASCE (Aug. 2025 – Jun. 2026)
-- **Undergraduate Research Assistant**, SNUCEM, Seoul National University (Jan. 2022 – Sep. 2022, Jan. 2025 – Aug. 2025)
+<div style="border-left: 3px solid #999; padding-left: 20px; margin-bottom: 10px;">
+  <div style="margin-bottom: 16px;">
+    <strong>Graduate Research Assistant</strong> <span style="float: right; color: gray; font-size: 0.85em;">Sep. 2025 – Present</span><br>
+    <span style="font-size: 0.9em;">SNUCEM, Seoul National University</span>
+  </div>
+  <div style="margin-bottom: 16px;">
+    <strong>Organizing Committee Assistant</strong> <span style="float: right; color: gray; font-size: 0.85em;">Aug. 2025 – Jun. 2026</span><br>
+    <span style="font-size: 0.9em;">i3CE 2026, ASCE</span>
+  </div>
+  <div style="margin-bottom: 16px;">
+    <strong>Undergraduate Research Assistant</strong> <span style="float: right; color: gray; font-size: 0.85em;">Jan. 2022 – Sep. 2022, Jan. 2025 – Aug. 2025</span><br>
+    <span style="font-size: 0.9em;">SNUCEM, Seoul National University</span>
+  </div>
+</div>
 
 ## Honors & Awards
 
-- **Hong Sungmok Honorary Professor Scholarship**, SNU Architecture Alumni Association (Feb. 2026)
-- **President**, Graduate Student Association, Dept. of Architecture & Architectural Engineering, SNU (Oct. 2025 – Sep. 2026)
-- **Student Leadership Award**, Seoul National University (Aug. 2025)
-- **Third Place**, Mooyoung CM Competition (Aug. 2025)
+<div style="margin-bottom: 10px;">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px;">
+    <div><strong>Hong Sungmok Honorary Professor Scholarship</strong><br><span style="font-size: 0.9em;">SNU Architecture Alumni Association</span></div>
+    <span style="color: gray; font-size: 0.85em; white-space: nowrap; margin-left: 20px;">Feb. 2026</span>
+  </div>
+  <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px;">
+    <div><strong>President, Graduate Student Association</strong><br><span style="font-size: 0.9em;">Dept. of Architecture & Architectural Engineering, SNU</span></div>
+    <span style="color: gray; font-size: 0.85em; white-space: nowrap; margin-left: 20px;">Oct. 2025 – Sep. 2026</span>
+  </div>
+  <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px;">
+    <div><strong>Student Leadership Award</strong><br><span style="font-size: 0.9em;">Seoul National University</span></div>
+    <span style="color: gray; font-size: 0.85em; white-space: nowrap; margin-left: 20px;">Aug. 2025</span>
+  </div>
+  <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px;">
+    <div><strong>Third Place</strong><br><span style="font-size: 0.9em;">Mooyoung CM Competition</span></div>
+    <span style="color: gray; font-size: 0.85em; white-space: nowrap; margin-left: 20px;">Aug. 2025</span>
+  </div>
+</div>
 
 ## News
 
