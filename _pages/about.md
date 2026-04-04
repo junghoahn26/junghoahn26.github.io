@@ -7,13 +7,14 @@ redirect_from:
   - /about.html
 ---
 
-I am a M.S. student in Architectural Engineering at [Seoul National University](https://www.snu.ac.kr) and a member of [SNUCEM](https://cem.snu.ac.kr), advised by [Dr. Changbum Ryan Ahn](https://cbryanahn.github.io/).
+I am a M.S. student in Architectural Engineering at [Seoul National University](https://www.snu.ac.kr) and a member of [SNUCEM](https://cem.snu.ac.kr), advised by [Dr. Changbum Ryan Ahn](https://cbryanahn.github.io/). My research interests include construction robotics, imitation learning, and human-robot collaboration, with a particular focus on human-in-the-loop robot learning.
 
 ## Research Interests
 
 - Construction Robotics
 - Imitation Learning
 - Human-Robot Collaboration
+- Human-in-the-Loop Robot Learning
 
 ## Education
 
