@@ -103,5 +103,4 @@ I am a M.S. student in Architectural Engineering at [Seoul National University](
 
 ### 2025
 - <span style="font-weight: 700; font-size: 1.15em;">Aug.</span> <span style="font-size: 0.85em;">Received Student Leadership Award (4 recipients among all graduates). [[photo]](/images/news/leadership_award_2025.jpg)</span>
-- <span style="font-weight: 700; font-size: 1.15em;">Aug.</span> <span style="font-size: 0.85em;">Third Place at Mooyoung CM Competition.</span>
 - <span style="font-weight: 700; font-size: 1.15em;">Aug.</span> <span style="font-size: 0.85em;">Graduated from Seoul National University (B.S. in Architectural Engineering, Minor in Material Science and Engineering).</span>
