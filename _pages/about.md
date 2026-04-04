@@ -11,10 +11,24 @@ I am a M.S. student in Architectural Engineering at [Seoul National University](
 
 ## Research Interests
 
-- Construction Robotics
-- Imitation Learning
-- Human-Robot Collaboration
-- Human-in-the-Loop Robot Learning
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px;">
+  <div style="padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;">
+    <strong>Construction Robotics</strong><br>
+    <span style="font-size: 0.85em; color: gray;">Deploying robotic systems in unstructured construction environments</span>
+  </div>
+  <div style="padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;">
+    <strong>Imitation Learning</strong><br>
+    <span style="font-size: 0.85em; color: gray;">Enabling robots to learn skills from human demonstrations</span>
+  </div>
+  <div style="padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;">
+    <strong>Human-Robot Collaboration</strong><br>
+    <span style="font-size: 0.85em; color: gray;">Frameworks for safe and efficient human-robot teamwork</span>
+  </div>
+  <div style="padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;">
+    <strong>Human-in-the-Loop Robot Learning</strong><br>
+    <span style="font-size: 0.85em; color: gray;">Incorporating real-time human feedback into robot learning</span>
+  </div>
+</div>
 
 ## Education
 
