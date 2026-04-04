@@ -45,11 +45,11 @@ I am a M.S. student at [Seoul National University](https://www.snu.ac.kr), worki
 ## News
 
 ### 2026
-- **Apr.** Personal website launched.
-- **Feb.** Received Hong Sung-Mok Scholarship from SNU Architecture Alumni Association.
+- <span style="font-weight: 700; font-size: 1.05em; color: #333;">Apr.</span> <span style="font-size: 0.92em;">Personal website launched.</span>
+- <span style="font-weight: 700; font-size: 1.05em; color: #333;">Feb.</span> <span style="font-size: 0.92em;">Received Hong Sung-Mok Scholarship from SNU Architecture Alumni Association.</span>
   <br><img src="/images/news/scholarship_2026.jpg" alt="Hong Sung-Mok Scholarship" style="max-width: 300px; margin-top: 8px; border-radius: 4px;">
 
 ### 2025
-- **Aug.** Received Student Leadership Award (4 recipients among all graduates).
+- <span style="font-weight: 700; font-size: 1.05em; color: #333;">Aug.</span> <span style="font-size: 0.92em;">Received Student Leadership Award (4 recipients among all graduates).</span>
   <br><img src="/images/news/leadership_award_2025.jpg" alt="Student Leadership Award" style="max-width: 300px; margin-top: 8px; border-radius: 4px;">
-- **Aug.** Graduated from Seoul National University (B.S. in Architectural Engineering, Minor in Material Science and Engineering).
+- <span style="font-weight: 700; font-size: 1.05em; color: #333;">Aug.</span> <span style="font-size: 0.92em;">Graduated from Seoul National University (B.S. in Architectural Engineering, Minor in Material Science and Engineering).</span>
