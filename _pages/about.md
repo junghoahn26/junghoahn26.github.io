@@ -24,5 +24,6 @@ I am a M.S. student at [Seoul National University](https://www.snu.ac.kr), worki
 ## News
 
 - **[Apr. 2026]** Personal website launched.
+- **[Feb. 2026]** Received Hong Sung-Mok Scholarship from SNU Architecture Alumni Association.
 - **[Aug. 2025]** Received Student Leadership Award (4 recipients among all graduates).
 - **[Aug. 2025]** Graduated from Seoul National University (B.S. in Architectural Engineering, Minor in Material Science and Engineering).
