@@ -109,23 +109,22 @@ I am an M.S. student in Architectural Engineering at [Seoul National University]
 
 ## News
 
-<div style="border-left: 3px solid #999; padding-left: 20px;">
-  <div style="margin-bottom: 20px;">
-    <span style="font-weight: 700; font-size: 1.1em;">2026</span>
-    <div style="margin-top: 8px; margin-bottom: 6px;">
-      <strong style="font-size: 0.95em;">Apr.</strong> <span style="font-size: 0.85em;">Personal website launched.</span>
-    </div>
-    <div style="margin-bottom: 6px;">
-      <strong style="font-size: 0.95em;">Feb.</strong> <span style="font-size: 0.85em;">Received Hong Sung-Mok Scholarship from SNU Architecture Alumni Association. [[photo]](/images/news/scholarship_2026.jpg)</span>
-    </div>
+<span style="font-weight: 700; font-size: 1.1em;">2026</span>
+<div style="border-left: 3px solid #999; padding-left: 20px; margin-bottom: 20px;">
+  <div style="margin-bottom: 6px;">
+    <strong style="font-size: 0.95em;">Apr.</strong> <span style="font-size: 0.85em;">Personal website launched.</span>
   </div>
-  <div style="margin-bottom: 20px;">
-    <span style="font-weight: 700; font-size: 1.1em;">2025</span>
-    <div style="margin-top: 8px; margin-bottom: 6px;">
-      <strong style="font-size: 0.95em;">Aug.</strong> <span style="font-size: 0.85em;">Received Student Leadership Award (4 recipients among all graduates). [[photo]](/images/news/leadership_award_2025.jpg)</span>
-    </div>
-    <div style="margin-bottom: 6px;">
-      <strong style="font-size: 0.95em;">Aug.</strong> <span style="font-size: 0.85em;">Graduated from Seoul National University (B.S. in Architectural Engineering, Minor in Material Science and Engineering).</span>
-    </div>
+  <div style="margin-bottom: 6px;">
+    <strong style="font-size: 0.95em;">Feb.</strong> <span style="font-size: 0.85em;">Received Hong Sung-Mok Scholarship from SNU Architecture Alumni Association. [[photo]](/images/news/scholarship_2026.jpg)</span>
+  </div>
+</div>
+
+<span style="font-weight: 700; font-size: 1.1em;">2025</span>
+<div style="border-left: 3px solid #999; padding-left: 20px; margin-bottom: 20px;">
+  <div style="margin-bottom: 6px;">
+    <strong style="font-size: 0.95em;">Aug.</strong> <span style="font-size: 0.85em;">Received Student Leadership Award (4 recipients among all graduates). [[photo]](/images/news/leadership_award_2025.jpg)</span>
+  </div>
+  <div style="margin-bottom: 6px;">
+    <strong style="font-size: 0.95em;">Aug.</strong> <span style="font-size: 0.85em;">Graduated from Seoul National University (B.S. in Architectural Engineering, Minor in Material Science and Engineering).</span>
   </div>
 </div>
