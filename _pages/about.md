@@ -7,27 +7,40 @@ redirect_from:
   - /about.html
 ---
 
-I am an M.S. student in Architectural Engineering at [Seoul National University](https://www.snu.ac.kr) and a member of [SNUCEM](https://cem.snu.ac.kr), advised by [Dr. Changbum Ryan Ahn](https://cbryanahn.github.io/). My research interests lie at the intersection of construction robotics and robot learning, with a particular focus on human-in-the-loop imitation learning. I aim to explore how robots can learn from and collaborate with human workers to overcome the unique challenges of unstructured construction environments.
+<style>
+.ri-card {
+  padding: 14px 18px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.ri-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transform: translateY(-2px);
+}
+</style>
+
+I am an M.S. student in Architectural Engineering at [Seoul National University](https://www.snu.ac.kr) and a member of [SNUCEM](https://cem.snu.ac.kr), advised by [Dr. Changbum Ryan Ahn](https://cbryanahn.github.io/). My research interests lie at the intersection of **construction robotics** and **robot learning**, with a particular focus on **human-in-the-loop imitation learning**. I aim to explore how robots can learn from and collaborate with human workers to overcome the unique challenges of unstructured construction environments.
 
 ## Research Interests
 
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px;">
-  <div style="padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;">
+  <div class="ri-card">
     <span style="font-size: 1.3em;">🏗️</span><br>
     <strong>Construction Robotics</strong><br>
     <span style="font-size: 0.85em; color: gray;">Deploying robotic systems in unstructured construction environments</span>
   </div>
-  <div style="padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;">
+  <div class="ri-card">
     <span style="font-size: 1.3em;">🧠</span><br>
     <strong>Imitation Learning</strong><br>
     <span style="font-size: 0.85em; color: gray;">Enabling robots to learn skills from human demonstrations</span>
   </div>
-  <div style="padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;">
+  <div class="ri-card">
     <span style="font-size: 1.3em;">🤝</span><br>
     <strong>Human-Robot Collaboration</strong><br>
     <span style="font-size: 0.85em; color: gray;">Frameworks for safe and efficient human-robot teamwork</span>
   </div>
-  <div style="padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;">
+  <div class="ri-card">
     <span style="font-size: 1.3em;">🔄</span><br>
     <strong>Human-in-the-Loop Robot Learning</strong><br>
     <span style="font-size: 0.85em; color: gray;">Incorporating real-time human feedback into robot learning</span>
@@ -86,22 +99,22 @@ I am an M.S. student in Architectural Engineering at [Seoul National University]
 
 ## Honors & Awards
 
-<div style="margin-bottom: 10px;">
-  <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px;">
-    <div><strong>Hong Sungmok Honorary Professor Scholarship</strong><br><span style="font-size: 0.9em;">SNU Architecture Alumni Association</span></div>
-    <span style="color: gray; font-size: 0.85em; white-space: nowrap; margin-left: 20px;">Feb. 2026</span>
+<div style="border-left: 3px solid #999; padding-left: 20px; margin-bottom: 10px;">
+  <div style="margin-bottom: 16px;">
+    <strong>Hong Sungmok Honorary Professor Scholarship</strong> <span style="float: right; color: gray; font-size: 0.85em;">Feb. 2026</span><br>
+    <span style="font-size: 0.9em;">SNU Architecture Alumni Association</span>
   </div>
-  <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px;">
-    <div><strong>President, Graduate Student Association</strong><br><span style="font-size: 0.9em;">Dept. of Architecture & Architectural Engineering, SNU</span></div>
-    <span style="color: gray; font-size: 0.85em; white-space: nowrap; margin-left: 20px;">Oct. 2025 – Sep. 2026</span>
+  <div style="margin-bottom: 16px;">
+    <strong>President, Graduate Student Association</strong> <span style="float: right; color: gray; font-size: 0.85em;">Oct. 2025 – Sep. 2026</span><br>
+    <span style="font-size: 0.9em;">Dept. of Architecture & Architectural Engineering, SNU</span>
   </div>
-  <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px;">
-    <div><strong>Student Leadership Award</strong><br><span style="font-size: 0.9em;">Seoul National University</span></div>
-    <span style="color: gray; font-size: 0.85em; white-space: nowrap; margin-left: 20px;">Aug. 2025</span>
+  <div style="margin-bottom: 16px;">
+    <strong>Student Leadership Award</strong> <span style="float: right; color: gray; font-size: 0.85em;">Aug. 2025</span><br>
+    <span style="font-size: 0.9em;">Seoul National University</span>
   </div>
-  <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px;">
-    <div><strong>Third Place</strong><br><span style="font-size: 0.9em;">Mooyoung CM Competition</span></div>
-    <span style="color: gray; font-size: 0.85em; white-space: nowrap; margin-left: 20px;">Aug. 2025</span>
+  <div style="margin-bottom: 16px;">
+    <strong>Third Place</strong> <span style="float: right; color: gray; font-size: 0.85em;">Aug. 2025</span><br>
+    <span style="font-size: 0.9em;">Mooyoung CM Competition</span>
   </div>
 </div>
 
