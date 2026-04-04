@@ -13,22 +13,28 @@ I am an M.S. student in Architectural Engineering at [Seoul National University]
 
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px;">
   <div style="padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;">
+    <span style="font-size: 1.3em;">🏗️</span><br>
     <strong>Construction Robotics</strong><br>
     <span style="font-size: 0.85em; color: gray;">Deploying robotic systems in unstructured construction environments</span>
   </div>
   <div style="padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;">
+    <span style="font-size: 1.3em;">🧠</span><br>
     <strong>Imitation Learning</strong><br>
     <span style="font-size: 0.85em; color: gray;">Enabling robots to learn skills from human demonstrations</span>
   </div>
   <div style="padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;">
+    <span style="font-size: 1.3em;">🤝</span><br>
     <strong>Human-Robot Collaboration</strong><br>
     <span style="font-size: 0.85em; color: gray;">Frameworks for safe and efficient human-robot teamwork</span>
   </div>
   <div style="padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;">
+    <span style="font-size: 1.3em;">🔄</span><br>
     <strong>Human-in-the-Loop Robot Learning</strong><br>
     <span style="font-size: 0.85em; color: gray;">Incorporating real-time human feedback into robot learning</span>
   </div>
 </div>
+
+---
 
 ## Education
 
@@ -57,6 +63,8 @@ I am an M.S. student in Architectural Engineering at [Seoul National University]
   </div>
 </div>
 
+---
+
 ## Experience
 
 <div style="border-left: 3px solid #999; padding-left: 20px; margin-bottom: 10px;">
@@ -73,6 +81,8 @@ I am an M.S. student in Architectural Engineering at [Seoul National University]
     <span style="font-size: 0.9em;">SNUCEM, Seoul National University</span>
   </div>
 </div>
+
+---
 
 ## Honors & Awards
 
@@ -95,12 +105,27 @@ I am an M.S. student in Architectural Engineering at [Seoul National University]
   </div>
 </div>
 
+---
+
 ## News
 
-### 2026
-- <span style="font-weight: 700; font-size: 1.15em;">Apr.</span> <span style="font-size: 0.85em;">Personal website launched.</span>
-- <span style="font-weight: 700; font-size: 1.15em;">Feb.</span> <span style="font-size: 0.85em;">Received Hong Sung-Mok Scholarship from SNU Architecture Alumni Association. [[photo]](/images/news/scholarship_2026.jpg)</span>
-
-### 2025
-- <span style="font-weight: 700; font-size: 1.15em;">Aug.</span> <span style="font-size: 0.85em;">Received Student Leadership Award (4 recipients among all graduates). [[photo]](/images/news/leadership_award_2025.jpg)</span>
-- <span style="font-weight: 700; font-size: 1.15em;">Aug.</span> <span style="font-size: 0.85em;">Graduated from Seoul National University (B.S. in Architectural Engineering, Minor in Material Science and Engineering).</span>
+<div style="border-left: 3px solid #999; padding-left: 20px;">
+  <div style="margin-bottom: 20px;">
+    <span style="font-weight: 700; font-size: 1.1em;">2026</span>
+    <div style="margin-top: 8px; margin-bottom: 6px;">
+      <strong style="font-size: 0.95em;">Apr.</strong> <span style="font-size: 0.85em;">Personal website launched.</span>
+    </div>
+    <div style="margin-bottom: 6px;">
+      <strong style="font-size: 0.95em;">Feb.</strong> <span style="font-size: 0.85em;">Received Hong Sung-Mok Scholarship from SNU Architecture Alumni Association. [[photo]](/images/news/scholarship_2026.jpg)</span>
+    </div>
+  </div>
+  <div style="margin-bottom: 20px;">
+    <span style="font-weight: 700; font-size: 1.1em;">2025</span>
+    <div style="margin-top: 8px; margin-bottom: 6px;">
+      <strong style="font-size: 0.95em;">Aug.</strong> <span style="font-size: 0.85em;">Received Student Leadership Award (4 recipients among all graduates). [[photo]](/images/news/leadership_award_2025.jpg)</span>
+    </div>
+    <div style="margin-bottom: 6px;">
+      <strong style="font-size: 0.95em;">Aug.</strong> <span style="font-size: 0.85em;">Graduated from Seoul National University (B.S. in Architectural Engineering, Minor in Material Science and Engineering).</span>
+    </div>
+  </div>
+</div>
