@@ -43,6 +43,19 @@ I am a M.S. student in Architectural Engineering at [Seoul National University](
   </div>
 </div>
 
+## Experience
+
+- **Graduate Research Assistant**, SNUCEM, Seoul National University (Sep. 2025 – Present)
+- **Organizing Committee Assistant**, i3CE 2026, ASCE (Aug. 2025 – Jun. 2026)
+- **Undergraduate Research Assistant**, SNUCEM, Seoul National University (Jan. 2022 – Sep. 2022, Jan. 2025 – Aug. 2025)
+
+## Honors & Awards
+
+- **Hong Sungmok Honorary Professor Scholarship**, SNU Architecture Alumni Association (Feb. 2026)
+- **President**, Graduate Student Association, Dept. of Architecture & Architectural Engineering, SNU (Oct. 2025 – Sep. 2026)
+- **Student Leadership Award**, Seoul National University (Aug. 2025)
+- **Third Place**, Mooyoung CM Competition (Aug. 2025)
+
 ## News
 
 ### 2026
@@ -51,4 +64,5 @@ I am a M.S. student in Architectural Engineering at [Seoul National University](
 
 ### 2025
 - <span style="font-weight: 700; font-size: 1.15em;">Aug.</span> <span style="font-size: 0.85em;">Received Student Leadership Award (4 recipients among all graduates). [[photo]](/images/news/leadership_award_2025.jpg)</span>
+- <span style="font-weight: 700; font-size: 1.15em;">Aug.</span> <span style="font-size: 0.85em;">Third Place at Mooyoung CM Competition.</span>
 - <span style="font-weight: 700; font-size: 1.15em;">Aug.</span> <span style="font-size: 0.85em;">Graduated from Seoul National University (B.S. in Architectural Engineering, Minor in Material Science and Engineering).</span>
