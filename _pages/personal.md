@@ -1,7 +1,7 @@
 ---
 permalink: /personal/
 title: "Outside the Lab"
-author_profile: true
+author_profile: false
 ---
 
 Coming soon!
