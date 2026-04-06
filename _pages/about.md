@@ -8,13 +8,15 @@ redirect_from:
 ---
 
 <style>
+.ri-card, .edu-card {
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
 .ri-card {
   padding: 14px 18px;
   border: 1px solid #ddd;
   border-radius: 8px;
-  transition: box-shadow 0.2s ease, transform 0.2s ease;
 }
-.ri-card:hover {
+.ri-card:hover, .edu-card:hover {
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
   transform: translateY(-2px);
 }
@@ -51,7 +53,7 @@ I am an M.S. student in Architectural Engineering at [Seoul National University]
 
 ## Education
 
-<div style="display: flex; align-items: center; margin-bottom: 20px;">
+<div class="edu-card" style="display: flex; align-items: center; margin-bottom: 12px; padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;">
   <img src="/images/snu-logo.png" alt="SNU" style="width: 80px; height: 80px; margin-right: 20px; object-fit: contain;">
   <div>
     <strong>M.S. in Architectural Engineering</strong><br>
@@ -59,7 +61,7 @@ I am an M.S. student in Architectural Engineering at [Seoul National University]
   </div>
 </div>
 
-<div style="display: flex; align-items: center; margin-bottom: 20px;">
+<div class="edu-card" style="display: flex; align-items: center; margin-bottom: 12px; padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;">
   <img src="/images/snu-logo.png" alt="SNU" style="width: 80px; height: 80px; margin-right: 20px; object-fit: contain;">
   <div>
     <strong>B.S. in Architectural Engineering</strong><br>
@@ -68,7 +70,7 @@ I am an M.S. student in Architectural Engineering at [Seoul National University]
   </div>
 </div>
 
-<div style="display: flex; align-items: center; margin-bottom: 20px;">
+<div class="edu-card" style="display: flex; align-items: center; margin-bottom: 12px; padding: 14px 18px; border: 1px solid #ddd; border-radius: 8px;">
   <img src="/images/utaustin-logo.png" alt="UT Austin" style="width: 80px; height: 80px; margin-right: 20px; object-fit: contain;">
   <div>
     <strong>Exchange Student</strong><br>
