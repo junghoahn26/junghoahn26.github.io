@@ -29,23 +29,19 @@ I am an M.S. student in Architectural Engineering at [Seoul National University]
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px;">
   <div class="ri-card">
     <span style="font-size: 1.3em;">🏗️</span><br>
-    <strong>Construction Robotics</strong><br>
-    <span style="font-size: 0.85em; color: gray;">Deploying robotic systems in unstructured construction environments</span>
+    <strong>Construction Robotics</strong>
   </div>
   <div class="ri-card">
     <span style="font-size: 1.3em;">🧠</span><br>
-    <strong>Imitation Learning</strong><br>
-    <span style="font-size: 0.85em; color: gray;">Enabling robots to learn skills from human demonstrations</span>
+    <strong>Imitation Learning</strong>
   </div>
   <div class="ri-card">
     <span style="font-size: 1.3em;">🤝</span><br>
-    <strong>Human-Robot Collaboration</strong><br>
-    <span style="font-size: 0.85em; color: gray;">Frameworks for safe and efficient human-robot teamwork</span>
+    <strong>Human-Robot Collaboration</strong>
   </div>
   <div class="ri-card">
     <span style="font-size: 1.3em;">🔄</span><br>
-    <strong>Human-in-the-Loop Robot Learning</strong><br>
-    <span style="font-size: 0.85em; color: gray;">Incorporating real-time human feedback into robot learning</span>
+    <strong>Human-in-the-Loop Robot Learning</strong>
   </div>
 </div>
 

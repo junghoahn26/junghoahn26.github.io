@@ -1,7 +1,5 @@
 main:
   - title: "Research"
     url: /research/
-  - title: "CV"
-    url: https://docs.google.com/document/d/1hw7hnK3-NNYNRK2FnVSVN3JqzWuhjiLMfxS2CTg9srk/edit?usp=sharing
   - title: "Outside the Lab"
     url: /personal/
