@@ -22,7 +22,7 @@ redirect_from:
 }
 </style>
 
-I am an M.S. student in Architectural Engineering at [Seoul National University](https://www.snu.ac.kr) and a member of [SNUCEM](https://cem.snu.ac.kr), advised by [Dr. Changbum Ryan Ahn](https://cbryanahn.github.io/). My research interests lie at the intersection of **construction robotics** and **robot learning**, with a particular focus on **human-in-the-loop imitation learning**. I aim to explore how robots can learn from and collaborate with human workers to overcome the unique challenges of unstructured construction environments.
+I am an M.S. student in Architectural Engineering at [Seoul National University](https://www.snu.ac.kr) and a member of [SNUCEM](https://cem.snu.ac.kr), advised by [Dr. Changbum Ryan Ahn](https://cbryanahn.github.io/). My research interests lie at the intersection of **construction robotics** and **robot learning**, with a particular focus on **humanoid and bimanual robots**. I aim to explore how these robots can acquire complex construction skills and collaborate with human workers to overcome the unique challenges of unstructured construction environments.
 
 ## Research Interests
 
@@ -40,8 +40,8 @@ I am an M.S. student in Architectural Engineering at [Seoul National University]
     <strong>Human-Robot Collaboration</strong>
   </div>
   <div class="ri-card">
-    <span style="font-size: 1.3em;">🔄</span><br>
-    <strong>Human-in-the-Loop Robot Learning</strong>
+    <span style="font-size: 1.3em;">🤖</span><br>
+    <strong>Humanoid &amp; Bimanual Robots</strong>
   </div>
 </div>
 
