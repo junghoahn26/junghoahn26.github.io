@@ -18,10 +18,10 @@ author_profile: false
 
 <div class="entries">
   <div class="entry">
-    <div class="entry__title">Multimodal Workload Analytics in Construction Human-Robot Collaboration: Effects of Admittance Parameters on Kinesthetic Human-in-the-Loop Correction</div>
+    <div class="entry__title"><a href="{{ '/research/admittance-workload/' | relative_url }}">Multimodal Workload Analytics in Construction Human-Robot Collaboration: Effects of Admittance Parameters on Kinesthetic Human-in-the-Loop <span class="nowrap">Correction <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></a></div>
     <div class="entry__date">Spring 2026</div>
     <div class="entry__sub">Team project, Data Analytics in Construction Safety and Health, Seoul National University</div>
-    <div class="entry__text">A user study on how a robot arm's admittance settings affect workers' workload during kinesthetic teaching.</div>
+    <div class="entry__text">A user study on how a robot arm's admittance settings affect operators' workload during kinesthetic teaching.</div>
   </div>
   <div class="entry">
     <div class="entry__title">NeRF-Based 3D Reconstruction for Construction Sites</div>

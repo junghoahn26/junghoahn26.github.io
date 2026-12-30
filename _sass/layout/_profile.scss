@@ -28,6 +28,7 @@ html[data-theme="dark"] {
 .page__title {
   margin-bottom: 0.4em;
   font-size: 1.5rem;
+  line-height: 1.25;
   letter-spacing: -0.02em;
 }
 
@@ -199,6 +200,58 @@ html[data-theme="dark"] .school img {
 
 .news__month {
   color: var(--text-second);
+}
+
+/* Project page ------------------------------------------------------------- */
+
+.page:has(.project) .page__title {
+  max-width: 36rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+.project {
+  font-size: 0.8125rem;
+
+  > :not(.project__meta) {
+    max-width: 36rem;
+  }
+
+  p {
+    margin: 0 0 1.1em;
+  }
+
+  figure {
+    display: block;
+    margin: 1.5em 0;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  figcaption {
+    margin: 0.6em 0 0;
+    color: var(--text-second);
+    font-family: inherit;
+    font-size: 0.75rem;
+    line-height: 1.5;
+  }
+
+  .project__meta,
+  .project__back {
+    color: var(--text-second);
+    font-size: 0.75rem;
+  }
+
+  .project__back {
+    margin-top: 2em;
+  }
 }
 
 /* Header and profile column ------------------------------------------------ */
